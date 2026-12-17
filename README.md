@@ -1,4 +1,4 @@
 # apna-college-demo1
 this is for study 
-<b>
+<br>
 Author-kalyani Shewale
